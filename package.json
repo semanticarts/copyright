@@ -18,13 +18,13 @@
     "test": "npm run build && vitest run",
     "prepare": "husky",
     "show-updates": "npx npm-check-updates --cooldown 10d",
-    "update": "npx npm-check-updates --cooldown 10d --target minor -u"
+    "update": "npx npm-check-updates --cooldown 10d --target minor -u && npm install"
   },
   "pkg": {
     "scripts": "dist/**/*.js"
   },
   "engines": {
-    "node": "^20.19.0 || ^22.13.0 || >=24"
+    "node": "^22.18.0 || >=24"
   },
   "author": "Kaspar Poland @ Semantic Arts",
   "license": "ISC",
