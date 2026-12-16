@@ -1,4 +1,13 @@
 set +e
+
+BRANCH=`git rev-parse --abbrev-ref HEAD`
+
+if { [ "$BRANCH" = "develop" ] || [ "$BRANCH" = "master" ] || [ "$BRANCH" = "main" ]; }
+then
+  >&2 echo "You are on branch $BRANCH. You should not commit to this branch directly!"
+  exit 1
+fi
+
 npm run clean
 set -e
 npm run test
