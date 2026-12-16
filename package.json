@@ -17,7 +17,8 @@
     "clean": "rm -rf ./dist; rm copyright",
     "test": "npm run build && vitest run",
     "prepare": "husky",
-    "update": "npm-check-updates --cooldown 10d"
+    "show-updates": "npx npm-check-updates --cooldown 10d",
+    "update": "npx npm-check-updates --cooldown 10d --target minor -u"
   },
   "pkg": {
     "scripts": "dist/**/*.js"
@@ -36,33 +37,33 @@
     "ts-transformer-keys": "^0.4.4",
     "winston": "^3.19.0",
     "yargs": "^18.2.0",
-    "zod": "^4.3.6"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/eslint": "^9.6.1",
     "@types/fs-extra": "^11.0.4",
     "@types/glob": "^9.0.0",
-    "@types/lodash": "^4.17.24",
-    "@types/node": "^26.6.3",
+    "@types/lodash": "^4.17.28",
+    "@types/node": "^26.6.11",
     "@types/tmp": "^0.2.6",
     "@types/yargs": "^17.0.35",
-    "@typescript-eslint/eslint-plugin": "^8.59.4",
-    "@typescript-eslint/parser": "^8.71.2",
-    "@vitest/coverage-v8": "^4.1.2",
-    "eslint": "^10.4.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
-    "eslint-import-resolver-typescript": "^4.4.5",
-    "eslint-plugin-import-x": "^4.17.1",
+    "eslint-import-resolver-typescript": "^4.4.6",
+    "eslint-plugin-import-x": "^4.19.0",
     "eslint-plugin-prettier": "^5.5.7",
     "husky": "^9.1.7",
-    "npm-check-updates": "^22.2.9",
+    "npm-check-updates": "^23.1.1",
     "pkg": "^5.8.1",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "ts-node": "^10.9.2",
     "ts-to-zod": "^5.1.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.57.2",
-    "vitest": "^4.1.2"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   }
 }
